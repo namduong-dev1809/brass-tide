@@ -1,0 +1,35 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #1B2838;
+  font-family: "Trebuchet MS", "DejaVu Sans", Verdana, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.frame {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 35%, #273D54 0%, #16212E 100%);
+}
+
+#stage {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  max-width: 100vw;
+  max-height: 100vh;
+  background: #F6EFE0;
+  cursor: none;
+  box-shadow: 0 14px 48px rgba(0, 0, 0, 0.45);
+}
